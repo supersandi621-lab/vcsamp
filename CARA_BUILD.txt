@@ -1,0 +1,8 @@
+CARA BUILD Vcs.so DARI HP (tanpa PC)
+1. Buat akun github.com, buat repository baru (Private juga boleh).
+2. Upload SEMUA isi folder ini ke repo (termasuk folder .github).
+3. Buka tab "Actions" -> pilih "Build Vcs.so" -> Run workflow.
+4. Tunggu ~2 menit, buka hasilnya, download artifact "Vcs-so".
+5. Dari zip artifact, ambil arm64-v8a/Vcs.so (HP modern) atau armeabi-v7a/Vcs.so (HP lama).
+6. Taruh Vcs.so di folder lib MonetLoader, restart game, ketik /svoc.
+Kalau build error, copy log merahnya dan kirim ke saya.

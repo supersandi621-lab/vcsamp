@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+project(Vcs)
+set(CMAKE_CXX_STANDARD 17)
+add_library(Vcs SHARED Vcs.cpp)
+target_compile_options(Vcs PRIVATE -O2 -fvisibility=hidden)
+target_link_libraries(Vcs OpenSLES aaudio log dl)
